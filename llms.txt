@@ -1,0 +1,7 @@
+# AI Dev Security & Portability Kit — CVE-2026-136998 & Multi-Agent AppSec
+
+> Runnable Docker Sandboxes `CVE-2026-136998` proxy credential leak scanner, portable multi-model coding skills (Claude Code, Grok Build, Codex), and AppSec pre-launch audit checklist.
+
+- [GitHub Repository](https://github.com/makpromak/ai-dev-security-kit): Run `bash scripts/check-docker-cve-2026-136998.sh`
+- [Agent Doctor CLI + MCP Scanner](https://github.com/makpromak/agent-doctor): Full automated security & skill-injection CLI (`SARIF 2.1.0`).
+- [50 Production AI Agent Skills Hub](https://makpromak.github.io): Interactive 50-skill registry, auto-stack CLI & `llms.txt` GEO hub.
